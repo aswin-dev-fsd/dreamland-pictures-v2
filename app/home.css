@@ -6,7 +6,7 @@
 .home-ctas { display: flex; gap: 12px; justify-content: center; margin-top: 34px; flex-wrap: wrap; }
 
 /* Scribble behind "Accelerate." */
-.scribble { position: relative; display: inline-block; isolation: isolate; padding: 0 .06em; transform: rotate(-2deg); /* same tilt as the v2 mock */ }
+.scribble { position: relative; display: inline-block; isolation: isolate; padding: 0 .06em; transform: rotate(-4deg); /* reads like the mock's -2deg box, which had straight edges to show the tilt */ }
 .scribble-svg { position: absolute; z-index: -1; left: -4%; right: -4%; top: 8%; bottom: -6%; width: 108%; height: 98%; overflow: visible; }
 .scribble-svg path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: scribble-draw 1.4s .35s var(--ease) forwards; opacity: .9; }
 @keyframes scribble-draw { to { stroke-dashoffset: 0; } }
