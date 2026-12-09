@@ -1,0 +1,10 @@
+node_modules
+.next
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+# Local Claude/editor settings
+.claude/settings.local.json
+.impeccable/hook.cache.json

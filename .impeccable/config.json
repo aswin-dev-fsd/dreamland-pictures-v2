@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "components/enquiry.css"
+        ],
+        "createdAt": "2026-12-09T16:43:29.801Z",
+        "reason": "Claude: L13 is the 3px sending progress bar along the submit button, specified in Build Prompt 8; not a card side-tab"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+/* Hero sits under the sticky nav so the video runs full-bleed behind it */
+.prod-hero { position: relative; min-height: 900px; margin-top: -88px; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+.prod-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.prod-video-ph { display: flex; align-items: flex-end; justify-content: center; padding-bottom: 84px; background: #1f1915; color: #5e5249; }
+.prod-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 8, 7, .75) 0%, rgba(10, 8, 7, .15) 35%, rgba(10, 8, 7, .2) 55%, rgba(10, 8, 7, .95) 100%); }
+.letterbox { position: absolute; left: 0; right: 0; height: 64px; background: #000; }
+.letterbox.top { top: 0; } .letterbox.bottom { bottom: 0; }
+.viewfinder { position: absolute; left: 40px; right: 40px; top: 104px; bottom: 104px; z-index: 1; pointer-events: none; }
+.vf { position: absolute; width: 34px; height: 34px; display: block; border-color: #f6efe6; border-style: solid; border-width: 0; }
+.vf.tl { left: 0; top: 0; border-left-width: 2px; border-top-width: 2px; }
+.vf.tr { right: 0; top: 0; border-right-width: 2px; border-top-width: 2px; }
+.vf.bl { left: 0; bottom: 0; border-left-width: 2px; border-bottom-width: 2px; }
+.vf.br { right: 0; bottom: 0; border-right-width: 2px; border-bottom-width: 2px; }
+.vf-meta { position: absolute; left: 48px; top: 8px; color: var(--ink-2); }
+.vf-rec { position: absolute; right: 48px; top: 8px; color: var(--amber); }
+.prod-copy { position: relative; z-index: 2; padding: 160px 24px 120px; text-align: center; }
+.prod-hero .widget { z-index: 2; }
+.pw-slate { width: 190px; padding: 14px; border-radius: 16px; background: #f6efe6; color: #0a0807; }
+.pw-stripes { height: 16px; border-radius: 4px; background: repeating-linear-gradient(-45deg, #0a0807 0 10px, #f6efe6 10px 20px); }
+.pw-bubble { width: 122px; height: 122px; border-radius: 50%; background: #ff5a2e; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.pw-tag { padding: 10px 16px; border-radius: 999px; background: #ffb547; color: #140a06; font-weight: 600; font-size: 13px; }
+.pw-edit { width: 220px; padding: 14px; border-radius: 16px; background: rgba(20, 16, 13, .85); border: 1px solid var(--line); }
+.pw-wave { display: flex; align-items: center; gap: 3px; height: 24px; margin-top: 8px; }
+.pw-wave i { width: 3px; background: #ffb547; display: block; }
+@media (max-width: 820px) { .prod-hero { min-height: 720px; } .viewfinder { left: 16px; right: 16px; } }
+
+/* Film tabs */
+.film-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 36px; }
+.film-tab { padding: 11px 18px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; background: transparent; color: var(--ink); border: 1px solid var(--line-2); transition: background-color .3s, color .3s; }
+.film-tab.on { background: #f6efe6; color: #0a0807; border-color: #f6efe6; }
+.film-panel { margin-top: 28px; gap: 32px; align-items: center; }
+.film-frame-wrap { display: flex; justify-content: center; align-items: center; min-height: 520px; }
+.film-frame { position: relative; border-radius: 24px; background: #1f1915; transition: aspect-ratio .8s var(--ease), width .8s var(--ease); }
+.film-code { position: absolute; left: 14px; top: 12px; font-size: 11px; color: var(--ink-3); }
+.film-ratio { position: absolute; right: 14px; top: 12px; font-size: 11px; color: var(--amber); }
+.film-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: #f6efe6; color: #0a0807; display: flex; align-items: center; justify-content: center; }
+.film-list { display: flex; flex-direction: column; margin-top: 18px; border-top: 1px solid var(--line); }
+.film-list div { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.film-list .mono { color: var(--ink-3); margin-right: 12px; }
+@keyframes film-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-width: 820px) { .film-frame-wrap { min-height: 0; } }
+
+[data-theme="production"] .banner-main { background: #0a0807; color: #fff; }
