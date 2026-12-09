@@ -60,7 +60,7 @@ These points were raised on 2026-12-09 and the build went ahead on the proposed 
 4. **FORM green on other pages.** To keep the FORM division consistent, FORM's pink was also changed to green where FORM appears on other pages (Home hero widget, Home "Four Worlds" FORM tile, Contact "Branding" chip).
 5. **FORM and REACH now share lime green.** Both divisions use `#C8F03C`. To decide when the REACH changes are confirmed.
 6. **Footer** is shown on every built page (the mockups only had it on Home), as Prompt 0 asks.
-7. **Links to pages not built yet** (Work, About, REACH) open a "This page doesn't exist (yet)." page.
+7. **Links to pages not built yet** (REACH) open a "This page doesn't exist (yet)." page.
 
 ## Build status
 
@@ -72,6 +72,9 @@ Built in the project root as a Next.js 15 site (TypeScript, Tailwind v4, plain C
 | `/capabilities/form` | FORM — Branding | Light, green |
 | `/capabilities/build` | BUILD — Websites & Software | Dark, electric blue |
 | `/capabilities/production` | PRODUCTION — Films | Dark, ember (hero ready for video) |
+| `/collection` | Work | Light, Dreamland Blue |
+| `/collection/[project]` | Project page (12 projects) | Takes its division's theme |
+| `/about` | About | Light, Dreamland Blue |
 | `/contact` | Contact | Light, Dreamland Blue |
 | `/api/enquiry` | Enquiry form endpoint | — |
 
@@ -94,9 +97,21 @@ npm install
 npm run dev
 ```
 
+## Added later on 2026-12-09: Work, project and About pages
+
+Approved by the client after asking why Work and About showed the "doesn't exist (yet)" page. Built from Prompts 6 and 7, with project and About text taken from the v1 prototype.
+
+- **Work (`/collection`):** all 12 projects. Filter by Branding, Digital, Marketing or Films, each with a count; the filter is kept in the address (`?division=build`). Grid view in a mixed-size layout, or list view with an image preview that follows the mouse. Marketing has no projects yet, so it shows a "coming soon" message. Two dashed "In the making" cards: business systems, and strategy & marketing stories.
+- **Project pages (`/collection/[project]`):** one per project, in its division's colours (FORM green, BUILD dark blue, PRODUCTION dark ember; REACH would use Home's until its page is confirmed). Each has the hero with client, services, industry and year; a chapter list on the left that follows you and highlights where you are; the division's chapters, each marked "Story in progress"; a "Want something like this?" bar that prefills the contact form; more projects from the same division; and a "Next project" link.
+- **About (`/about`):** headline with four floating division cards; the logo's four squares split apart into one card per division as you scroll, then lock back into the logo (plain stacked cards on phones and with reduced motion); four beliefs; a team grid whose photos swap to a candid shot with a fun fact on hover; a studio photo grid; and a stats row.
+- The Home archive now uses the same project list as the Work page.
+
+Checked in the browser at 1440 × 900 and 375 × 812: filters, list view and hover preview, chapter tracking, the four-squares scroll, team hover, and no horizontal scrolling on phones. `npm run build` passes.
+
+Still placeholders: project images, client industry and year, chapter content, team names, roles and photos, studio photos, and stats.
+
 ## Not in this round
 
 - REACH page.
-- Work, case study and About pages (Prompts 6 and 7).
 - Real content: contact details, stats, testimonials, FAQ answers, project images and videos (all still `[placeholder]`).
 - Sending enquiries by email needs `RESEND_API_KEY` and `ENQUIRY_EMAIL` to be set; without them the form shows an error with a WhatsApp fallback.

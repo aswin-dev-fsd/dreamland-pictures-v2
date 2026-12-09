@@ -115,7 +115,6 @@
 }
 .archive-title { font-size: 21px; line-height: 1.1; }
 .archive-sum { font-size: 13px; color: var(--ink-2); line-height: 1.4; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
-.archive-tag { flex: none; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; }
 @media (max-width: 820px) {
   .archive { min-height: 0; }
   .archive-grid { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: none; grid-auto-rows: 260px; }

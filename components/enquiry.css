@@ -18,4 +18,3 @@
 .err:empty { display: none; }
 @media (max-width: 560px) { .enq-row { grid-template-columns: 1fr; } .enq-compact, .enq-full { padding: 22px; } }
 .chip-svc { display: inline-flex; align-items: center; gap: 8px; }
-.chip-dot { width: 8px; height: 8px; border-radius: 50%; display: block; flex: none; box-shadow: 0 0 0 1px rgba(20, 20, 20, .12); }

@@ -190,7 +190,7 @@ button { font: inherit; color: inherit; }
 .g12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
 .span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; } .span-5 { grid-column: span 5; }
 .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; } .span-8 { grid-column: span 8; }
-.span-12 { grid-column: span 12; }
+.span-9 { grid-column: span 9; } .span-12 { grid-column: span 12; }
 
 /* ---------- Components ---------- */
 
@@ -223,6 +223,9 @@ button { font: inherit; color: inherit; }
   display: inline-block; padding: 7px 12px; border-radius: 999px;
   border: 1px solid var(--line); font-size: 13px; line-height: 1.3;
 }
+
+/* Division tag pill (project cards) */
+.archive-tag { flex: none; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
 
 .media {
   position: relative; display: flex; align-items: flex-end;
@@ -270,6 +273,7 @@ button { font: inherit; color: inherit; }
   background: transparent; color: var(--ink); border: 1px solid var(--line-2);
   transition: background-color .2s, color .2s, border-color .2s;
 }
+.chip-dot { width: 8px; height: 8px; border-radius: 50%; display: block; flex: none; box-shadow: 0 0 0 1px rgba(20, 20, 20, .12); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 
 /* Closing panel */

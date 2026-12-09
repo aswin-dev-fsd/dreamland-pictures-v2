@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { projects, divisionTag, type Division } from "@/content/projects";
+import { featured, divisionTag, type Division } from "@/content/projects";
 import { Media } from "./Bits";
 
 const FILTERS: { label: string; key: Division | "all" }[] = [
@@ -16,6 +16,13 @@ const FILTERS: { label: string; key: Division | "all" }[] = [
 // Placement in a 12-col × 2-row grid so the whole section fits one viewport.
 const AREA = ["a-1", "a-2", "a-3", "a-4", "a-5", "a-6"];
 
+// Short lines used on the Home tiles (from the v2 mock).
+const LINE: Record<string, string> = {
+  althiya: "A visual direction with its own character and presence.",
+  "suvi-thoorigai": "Products, vendors and customers in one shop.",
+  "arulmigu-mariamman-sweets": "A visual journey into traditional sweets — identity, craftsmanship and experience.",
+};
+
 export function ArchiveGrid() {
   const [f, setF] = useState<Division | "all">("all");
   return (
@@ -28,7 +35,7 @@ export function ArchiveGrid() {
         ))}
       </div>
       <div className="archive-grid">
-        {projects.map((p, i) => {
+        {featured.map((p, i) => {
           const tag = divisionTag[p.division];
           const dim = f !== "all" && f !== p.division;
           return (
@@ -37,7 +44,7 @@ export function ArchiveGrid() {
               <div className="archive-cap">
                 <div>
                   <div className="archive-title display">{p.title}</div>
-                  <div className="archive-sum">{p.summary}</div>
+                  <div className="archive-sum">{LINE[p.slug] ?? p.category}</div>
                 </div>
                 <span className="archive-tag" style={{ background: tag.bg, color: tag.ink }}>{tag.label}</span>
               </div>
